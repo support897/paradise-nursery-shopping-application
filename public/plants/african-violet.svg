@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+<rect width="600" height="450" fill="#7b2cbf"/>
+<circle cx="300" cy="200" r="130" fill="#e0aaff" opacity="0.35"/>
+<text x="300" y="255" font-size="150" text-anchor="middle">💜</text>
+<path d="M220 360 L380 360 L355 430 L245 430 Z" fill="#8d5a3b"/>
+<rect x="205" y="340" width="190" height="28" rx="8" fill="#a9714b"/>
+</svg>

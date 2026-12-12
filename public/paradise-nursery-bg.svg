@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#74c69d"/><stop offset="0.55" stop-color="#2d6a4f"/><stop offset="1" stop-color="#081c15"/>
+</linearGradient></defs>
+<rect width="1600" height="1000" fill="url(#g)"/>
+<circle cx="1320" cy="170" r="110" fill="#ffe8a3" opacity="0.9"/>
+<g font-size="190">
+<text x="60" y="920">🌴</text><text x="330" y="960">🌿</text><text x="620" y="930">🪴</text>
+<text x="900" y="965">🌱</text><text x="1170" y="925">🌴</text><text x="1420" y="960">🍃</text>
+</g>
+<g font-size="90" opacity="0.85">
+<text x="180" y="300">🍃</text><text x="1250" y="430">🌿</text><text x="720" y="240">🌱</text>
+</g>
+</svg>
